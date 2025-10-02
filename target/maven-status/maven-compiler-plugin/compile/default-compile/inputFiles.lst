@@ -1,0 +1,15 @@
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\enums\clase.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\enums\EstadoPoliza.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\enums\EstadoReclamacion.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\enums\Main.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\enums\MetodoPago.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\enums\TipoSeguro.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\exceptions\ClienteException.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\exceptions\DomainException.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\model\Ajustador.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\model\Cliente.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\model\Cobertura.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\model\Poliza.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\valueobjects\Documento.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\valueobjects\Email.java
+C:\Users\unive\Documents\NetBeansProjects\empresaseguros\src\main\java\co\edu\udec\empresadeseguros\domain\valueobjects\Monto.java

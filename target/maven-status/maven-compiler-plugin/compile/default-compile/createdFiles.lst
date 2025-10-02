@@ -1,0 +1,15 @@
+co\edu\udec\empresadeseguros\domain\model\Cliente.class
+co\edu\udec\empresadeseguros\domain\enums\EstadoPoliza.class
+co\edu\udec\empresadeseguros\domain\exceptions\DomainException.class
+co\edu\udec\empresadeseguros\domain\model\Ajustador.class
+co\edu\udec\empresadeseguros\domain\enums\clase.class
+co\edu\udec\empresadeseguros\domain\Main.class
+co\edu\udec\empresadeseguros\domain\valueobjects\Monto.class
+co\edu\udec\empresadeseguros\domain\model\Poliza.class
+co\edu\udec\empresadeseguros\domain\enums\TipoSeguro.class
+co\edu\udec\empresadeseguros\domain\enums\MetodoPago.class
+co\edu\udec\empresadeseguros\domain\valueobjects\Email.class
+co\edu\udec\empresadeseguros\domain\enums\EstadoReclamacion.class
+co\edu\udec\empresadeseguros\domain\valueobjects\Documento.class
+co\edu\udec\empresadeseguros\domain\exceptions\ClienteException.class
+co\edu\udec\empresadeseguros\domain\model\Cobertura.class
